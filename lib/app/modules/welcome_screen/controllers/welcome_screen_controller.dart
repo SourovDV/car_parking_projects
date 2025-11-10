@@ -1,22 +1,20 @@
+import 'package:car_parking_projects/app/routes/app_pages.dart';
 import 'package:get/get.dart';
 
 class WelcomeScreenController extends GetxController {
-  //TODO: Implement WelcomeScreenController
+
+
+  Future<void> splashController()async{
+    await Future.delayed(const Duration(seconds: 2),(){
+      Get.offNamed(Routes.HOME_SCREEN);
+    });
+  }
 
   final count = 0.obs;
   @override
-  void onInit() {
-    super.onInit();
-  }
-
-  @override
   void onReady() {
     super.onReady();
-  }
-
-  @override
-  void onClose() {
-    super.onClose();
+    splashController();
   }
 
   void increment() => count.value++;
