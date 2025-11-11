@@ -34,15 +34,18 @@ class OnboadingScreenThree extends GetView<OnbodingScreeenOneController> {
                 Image.asset(PathName.togolThreeLogo),
                 SizedBox(width: 80.w),
                 Expanded(
-                  child: Container(
-                    height: 50.h,
-                    decoration: BoxDecoration(
-                      color: Colors.red,
-                      borderRadius: BorderRadius.circular(8),
+                  child: InkWell(
+                    onTap: ()=>controller.goHomeScreen(),
+                    child: Container(
+                      height: 50.h,
+                      decoration: BoxDecoration(
+                        color: Colors.red,
+                        borderRadius: BorderRadius.circular(8),
+                      ),
+                      child:Center(
+                        child:  Text("Get Started",style: TextStyle(color: Colors.white,fontSize: 18,fontWeight: FontWeight.w600),),
+                      )
                     ),
-                    child:Center(
-                      child:  Text("Get Started",style: TextStyle(color: Colors.white,fontSize: 18,fontWeight: FontWeight.w600),),
-                    )
                   ),
                 ),
               ],

@@ -39,7 +39,7 @@ class OnboadingScreeenTwoView extends GetView<OnbodingScreeenOneController> {
               children: [
                 Image.asset(PathName.togolTwoLogo),
                 InkWell(
-                  onTap: ()=>controller.nextPageThree(),
+
                   child: CommonNextButton(),
                 )
               ],

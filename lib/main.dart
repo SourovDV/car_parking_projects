@@ -33,6 +33,11 @@ class MyApp extends StatelessWidget {
                 fontWeight: FontWeight.w500,
                 fontSize: 16.sp,
               ),
+              bodyMedium: TextStyle(
+                fontSize: 20,
+                fontWeight: FontWeight.w600,
+                color: Colors.white,
+              ),
             ),
           ),
           debugShowCheckedModeBanner: false,
